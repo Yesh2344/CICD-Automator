@@ -1,3 +1,4 @@
+# Minor edit
 const path = require('path');
 
 function getAbsolutePath(relativePath) {
