@@ -32,3 +32,5 @@ The CICD Automator provides a REST API for interacting with pipelines. Here are 
 [![Build Status](https://travis-ci.org/your-repo/cicd-automator.svg?branch=master)](https://travis-ci.org/your-repo/cicd-automator)
 [![Code Coverage](https://coveralls.io/repos/your-repo/cicd-automator/badge.svg?branch=master)](https://coveralls.io/r/your-repo/cicd-automator)
 [![npm version](https://badge.fury.io/js/cicd-automator.svg)](https://www.npmjs.com/package/cicd-automator)
+
+Additional details added.
